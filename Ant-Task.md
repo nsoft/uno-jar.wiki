@@ -34,4 +34,5 @@ The above demonstrates the 3 parts of the ant task presently supported.
 * **lib** -  specifies the jar files to be included as dependencies. These will land in lib/ within the final jar file
 * **manifest** - Specifies attributes to be added to the top level manifest of the jar file. Specifying the `One-Jar-Main-Class` is almost always what you want and it should point to the class with a `public static void main(String[] args)` method that is the entry point for your application
 
-One-JAR had a couple other sections, and though they *might* still work, this is not tested or maintained presently. If you want to resurrect a feature from One-JAR or if you rely on something that seems to have not yet broken, you can either create a fork, or file an issue here and offer to maintain the feature.
+## Disclaimer
+One-JAR had a couple other sections, and though they *might* still work, this is not tested or maintained presently. If you want to resurrect a feature from One-JAR or if you want to rely on something that seems to have not yet broken, you can either create a fork, or file an issue here and offer to maintain the feature.
