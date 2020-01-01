@@ -4,7 +4,7 @@ https://github.com/nsoft/uno-jar/blob/master/build.xml
 
 Parts to note:
 ```
-<project name="one-jar" default="testAntTask" basedir="." xmlns:ns="antlib:com.needhamsoftware.unojar.ant">
+<project name="uno-jar" default="testAntTask" basedir="." xmlns:ns="antlib:com.needhamsoftware.unojar.ant">
 
   <path id="unojar.lib.path">
     <fileset dir="ant/build" includes="libs/*.jar"/>
