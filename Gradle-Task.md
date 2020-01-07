@@ -2,6 +2,10 @@ Uno-Jar offers a gradle task for use with gradle. Presently this task merely wra
 of this task will become more consistent with normal gradle behavior. For the moment the following works:
 
 ```
+plugins {
+  id "com.needhamsoftware.unojar" version "0.99"
+}
+
 unojar {
   unoJar "build/testJar2.jar"                        // <<< (1)
   manifestAttrs ("Test-Attribute" : "TestValue")     // <<< (2)
