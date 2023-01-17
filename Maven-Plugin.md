@@ -1,0 +1,1 @@
+Support for using Uno-Jar maven can be found at https://github.com/greening/unojar-maven-plugin
