@@ -1,0 +1,32 @@
+UnoJar explicitly supports LTS java versions. Starting with 2.0 (when it arrives) the major version increments of uno-jar will drop support for a prior LTS version and add support for the next LTS version of java. This is presently achieved by creating an MR jar. Versions between the two supported LTS versions are also intended to be supported but are unlikely to be less well tested.
+
+[cols="1,1,1,1"]
+|===
+|UnoJar \ JDK
+|JDK 8 
+|JDK 11 
+|JDK 17 
+
+|0.9.x
+|🟢
+|⛔ 
+|⛔
+
+|1.0.x
+|⛔
+|🟢
+|⛔ 
+
+
+| 1.1.x
+|🟢 
+|🟢
+|⛔ 
+
+| 2.0.x
+|⛔ 
+|🟢
+|🟢 
+
+|=== 
+
