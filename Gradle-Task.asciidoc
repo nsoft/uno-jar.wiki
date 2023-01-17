@@ -6,7 +6,6 @@
 
 Gradle Plugin
 =============
-
 :toc:
 :toc-placement: preamble
 :toclevels: 2
