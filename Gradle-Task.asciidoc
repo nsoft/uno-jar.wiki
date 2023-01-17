@@ -1,5 +1,35 @@
-Uno-Jar offers a gradle task for use with gradle. Presently this task merely wraps the Ant task. Future versions
-of this task will become more consistent with normal gradle behavior. For the moment the following works:
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+Gradle Plugin
+=============
+
+:toc:
+:toc-placement: preamble
+:toclevels: 2
+
+
+:source-linenums-option:
+
+// Need some preamble to get TOC:
+{empty}
+
+
+
+== New Plugin (1.1+)
+In 1.1 a new plugin written as an actual Gradle task written in java was contributed. 
+It can be configured as follows
+
+NOTE: To Do
+
+== Old Ant Based Plugin (through 1.0.x)
+
+Early versions Satisfied the need for a plugin expediently via a .groovy class that leaned heavily on hacks to actually run the ant 
+task under the covers. 
+For early versions the following works, but if there are bugs, upgrading to 1.1 is recommended since the Java based version will be supported going forward:
 
 ----
 plugins {
