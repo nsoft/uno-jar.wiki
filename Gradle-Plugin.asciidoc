@@ -20,9 +20,18 @@ Gradle Plugin
 
 == New Plugin (1.1+)
 In 1.1 a new plugin written as an actual Gradle task written in java was contributed. 
-It can be configured as follows
+It can be configured as follows for the simplest case
 
-NOTE: To Do
+----
+unojar {
+    archivesBaseName = 'myJarName'
+    mainClass = 'org.example.MyNiftyClass'
+}
+----
+
+That will result in myJarName-SNAPSHOT-1.0.jar (the base library) and in myJarName-SNAPSHOT-1.0-unojar.jar (the unojar)
+
+NOTE: To Do: more documentation of all the options
 
 == Old Ant Based Plugin (through 1.0.x)
 
