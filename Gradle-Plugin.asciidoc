@@ -29,9 +29,9 @@ unojar {
 }
 ----
 
-That will result in myJarName-SNAPSHOT-1.0.jar (the base library) and in myJarName-SNAPSHOT-1.0-unojar.jar (the unojar)
+Running the packageUnoJar task in gradle will then result in myJarName-SNAPSHOT-1.0.jar (the base library) and in myJarName-SNAPSHOT-1.0-unojar.jar (the unojar)
 
-NOTE: To Do: more documentation of all the options
+NOTE: To Do: more documentation of all the options, which have changed substantially. A more advanced configuration can be seen here: https://github.com/nsoft/jesterj/blob/4e7161c5988286417565dc00c72390b3e47cdc82/code/ingest/build.gradle#L497
 
 == Old Ant Based Plugin (through 1.0.x)
 
