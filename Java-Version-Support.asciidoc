@@ -27,7 +27,7 @@ UnoJar explicitly supports LTS java versions. Starting with 2.0 (when it arrives
 |⛔ 
 |⛔
 
-| 2.0.x
+| 2.0.x (unreleased)
 |⛔ 
 |🟢
 |🟢 
