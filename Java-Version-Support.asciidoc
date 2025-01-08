@@ -32,6 +32,12 @@ UnoJar explicitly supports LTS java versions. Starting with 2.0 (when it arrives
 |🟢
 |🟢 
 |?
+
+| 3.0.x (future)
+|⛔ 
+|⛔ 
+|🟢 
+|🟢 
 |=== 
 
 If/when new LTS versions come out and they haven't been tested, they will be denoted here with a ? and it is usually the case that *most* features continue to work. You are encouraged to give it a try and report any issues here on GitHub.
