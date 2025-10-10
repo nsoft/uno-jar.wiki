@@ -7,7 +7,7 @@ UnoJar explicitly supports LTS java versions. Starting with 2.0 (when it arrives
 |JDK 11 
 |JDK 17 
 |JDK 21
-|JDK 24 (Mar '25)
+|JDK 25 
 
 |0.9.x
 |🟢
